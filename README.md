@@ -4,7 +4,9 @@
 
 ## 下載
 
-到 [Releases](https://github.com/LabHub915/apocalypse-tribes/releases/latest) 頁，照最新一則說明裡「第一次下載」的連結下載壓縮檔，解壓縮後執行「末日部落.exe」。
+[下載末日部落（Windows，約 170 MB）](https://github.com/LabHub915/apocalypse-tribes/releases/latest/download/ApocalypseTribes.zip)
+
+解壓縮後執行「末日部落.exe」。第一次開遊戲時如果有新版本，它會問你要不要更新。
 
 - 需要 64 位元的 Windows 10 或 11，以及支援 Vulkan 的顯示卡。
 - 第一次執行時 Windows 可能會跳出「Windows 已保護您的電腦」：按「其他資訊」再按「仍要執行」。
