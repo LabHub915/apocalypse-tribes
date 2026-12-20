@@ -8,9 +8,9 @@
 
 | 系統 | 下載 | 怎麼開 |
 |---|---|---|
-| Windows 10／11（64 位元） | [ApocalypseTribes.zip](https://github.com/LabHub915/apocalypse-tribes/releases/latest/download/ApocalypseTribes.zip)（約 180 MB） | 解壓縮後執行「末日部落.exe」 |
-| Linux（64 位元） | [ApocalypseTribes-linux.tar.gz](https://github.com/LabHub915/apocalypse-tribes/releases/latest/download/ApocalypseTribes-linux.tar.gz)（約 175 MB） | 解開後執行 `ApocalypseTribes.x86_64` |
-| macOS（Intel 與 Apple 晶片） | [ApocalypseTribes-macos.zip](https://github.com/LabHub915/apocalypse-tribes/releases/latest/download/ApocalypseTribes-macos.zip)（約 210 MB） | 解壓縮後把 App 拖到「應用程式」 |
+| Windows 10／11（64 位元） | [ApocalypseTribes.zip](https://github.com/LabHub915/apocalypse-tribes/releases/latest/download/ApocalypseTribes.zip)（約 200 MB） | 解壓縮後執行「末日部落.exe」 |
+| Linux（64 位元） | [ApocalypseTribes-linux.tar.gz](https://github.com/LabHub915/apocalypse-tribes/releases/latest/download/ApocalypseTribes-linux.tar.gz)（約 195 MB） | 解開後執行 `ApocalypseTribes.x86_64` |
+| macOS（Intel 與 Apple 晶片） | [ApocalypseTribes-macos.zip](https://github.com/LabHub915/apocalypse-tribes/releases/latest/download/ApocalypseTribes-macos.zip)（約 225 MB） | 解壓縮後把 App 拖到「應用程式」 |
 
 - 需要支援 Vulkan 的顯示卡。
 - 語言：繁體中文、简体中文、English，在主畫面右上角切換。
@@ -19,11 +19,12 @@
 
 ## 遊戲內容
 
+- **四章戰役**：序章教你基本操作，接著是營火、部落、統一、屍王四章，建築、兵種和科技一章一章開放；四章打完會開放自由模式。
 - **兩種視角**：從空中框選部隊、蓋建築的指揮視角，和自己拿槍下場的角色視角，隨時切換。
 - **日夜循環**：白天擴張、佔資源點、拆屍巢；入夜後屍潮會攻擊所有部落的營地，每隔幾天還有血月夜。
 - **統一王國**：出生地周圍有 12 個部落，分屬五大陣營，打法各不相同。攻下大本營後可以掠奪、收編或安撫；統一之後還有屍王之巢。
 - **部隊養成**：9 種步兵、4 種載具，每一種都有自己的天賦盤；四條科技路線；殺敵會升老兵。
-- **指揮官**：五把武器用圖紙合成、在軍武研究中心強化，還有三種座駕。
+- **指揮官**：五把武器用軍武藍圖解鎖（3 份一把），在軍武研究中心強化，還有三種座駕。被指揮官打中的敵人會被標記，部隊集火它傷害更高。
 - **災變檔案**：野外的遺跡藏著舊時代的紀錄，派兵解讀，一份一份拼出這片廢土的故事。
 - **放大地圖**：滾輪縮放、拖曳移動、點一下鏡頭就跳過去，王國邊界和各部落一目了然。
 
@@ -35,9 +36,9 @@
 
 遊戲裡的主選單有「怎麼玩」「操作說明」和「教戰手冊」。同樣的內容也整理在這個專案的 **[Wiki](https://github.com/LabHub915/apocalypse-tribes/wiki)**：
 
-- [新手入門](https://github.com/LabHub915/apocalypse-tribes/wiki/新手入門)、[操作說明](https://github.com/LabHub915/apocalypse-tribes/wiki/操作說明)
+- [下載與安裝](https://github.com/LabHub915/apocalypse-tribes/wiki/下載與安裝)、[新手入門](https://github.com/LabHub915/apocalypse-tribes/wiki/新手入門)、[操作說明](https://github.com/LabHub915/apocalypse-tribes/wiki/操作說明)
 - [兵種](https://github.com/LabHub915/apocalypse-tribes/wiki/兵種)、[載具](https://github.com/LabHub915/apocalypse-tribes/wiki/載具)、[建築](https://github.com/LabHub915/apocalypse-tribes/wiki/建築)、[陣營與王國](https://github.com/LabHub915/apocalypse-tribes/wiki/陣營與王國)
-- [科技](https://github.com/LabHub915/apocalypse-tribes/wiki/科技)、[兵種天賦](https://github.com/LabHub915/apocalypse-tribes/wiki/兵種天賦)、[武器與圖紙](https://github.com/LabHub915/apocalypse-tribes/wiki/武器與圖紙)
+- [科技](https://github.com/LabHub915/apocalypse-tribes/wiki/科技)、[兵種天賦](https://github.com/LabHub915/apocalypse-tribes/wiki/兵種天賦)、[武器與藍圖](https://github.com/LabHub915/apocalypse-tribes/wiki/武器與藍圖)、[商店](https://github.com/LabHub915/apocalypse-tribes/wiki/商店)、[資源據點與遺跡](https://github.com/LabHub915/apocalypse-tribes/wiki/資源據點與遺跡)
 - [常見問題](https://github.com/LabHub915/apocalypse-tribes/wiki/常見問題)、[更新紀錄](https://github.com/LabHub915/apocalypse-tribes/wiki/更新紀錄)
 
 ## 更新
@@ -48,7 +49,7 @@
 
 ## English
 
-Apocalypse Tribes is a post-apocalyptic real-time strategy game. Gather supplies, build your camp, hold out against the zombie horde every night, and absorb the 12 tribes of the Kingdom. You can command from above or switch to Hero View and fight alongside your troops.
+Apocalypse Tribes is a post-apocalyptic real-time strategy game. Gather supplies, build your camp, hold out against the zombie horde every night, and absorb the 12 tribes of the Kingdom across a four-chapter campaign. You can command from above or switch to Hero View and fight alongside your troops.
 
 The game is playable in English (switch language at the top right of the main menu). Download links are in the table above; the game updates itself on launch. The wiki is currently in Traditional Chinese.
 
