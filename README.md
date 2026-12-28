@@ -9,13 +9,11 @@
 | 系統 | 下載 | 怎麼開 |
 |---|---|---|
 | Windows 10／11（64 位元） | [ApocalypseTribes.zip](https://github.com/LabHub915/apocalypse-tribes/releases/latest/download/ApocalypseTribes.zip)（約 260 MB） | 解壓縮後執行「末日部落.exe」 |
-| Linux（64 位元） | [ApocalypseTribes-linux.tar.gz](https://github.com/LabHub915/apocalypse-tribes/releases/latest/download/ApocalypseTribes-linux.tar.gz)（約 255 MB） | 解開後執行 `ApocalypseTribes.x86_64` |
-| macOS（Intel 與 Apple 晶片） | [ApocalypseTribes-macos.zip](https://github.com/LabHub915/apocalypse-tribes/releases/latest/download/ApocalypseTribes-macos.zip)（約 285 MB） | 解壓縮後把 App 拖到「應用程式」 |
 
 - 需要支援 Vulkan 的顯示卡。
 - 語言：繁體中文、简体中文、English，在主畫面右上角切換。
-- **Windows** 第一次執行可能會跳出「Windows 已保護您的電腦」：按「其他資訊」再按「仍要執行」。
-- **macOS** 的 App 沒有 Apple 的簽章，第一次要在它上面按右鍵選「打開」；如果還是被擋，到「系統設定 → 隱私權與安全性」按「強制打開」。
+- 第一次執行可能會跳出「Windows 已保護您的電腦」：按「其他資訊」再按「仍要執行」。
+- 遇到問題、想交流打法或交換分享碼，到 **[Discord 討論區](https://discord.gg/cWXaQudeCq)**。
 
 ## 遊戲內容
 
@@ -62,11 +60,7 @@
 
 Apocalypse Tribes is a post-apocalyptic real-time strategy game. Gather supplies and build your camp by day, hold out against the zombie horde by night, and absorb the 12 tribes of the Kingdom across a four-chapter campaign. Command from above, or switch to Hero View at any moment and fight alongside your troops. Short Game (up to 20 days, about 80 minutes at most) and the 10-Day Rush (about 40 minutes) open after Chapter 2, with different origins, challenges and wasteland events every time, plus a Weekly World that everyone shares. Free Mode opens once you finish the campaign.
 
-The game is playable in English (switch language at the top right of the main menu). Download links are in the table above; the game updates itself on launch. The wiki is currently in Traditional Chinese.
-
-## 製作
-
-鬼谷布萊恩（[YouTube 頻道](https://www.youtube.com/@%E9%AC%BC%E8%B0%B7%E5%B8%83%E8%90%8A%E6%81%A9)）
+The game is playable in English (switch language at the top right of the main menu). The Windows download link is in the table above; the game updates itself on launch. Questions, bug reports and share codes are welcome on our [Discord](https://discord.gg/cWXaQudeCq). The wiki is currently in Traditional Chinese.
 
 ## 版權
 
