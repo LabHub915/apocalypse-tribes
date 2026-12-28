@@ -26,10 +26,10 @@
 - **看得到今晚從哪裡來**：天一亮，屍群要來的位置就會立起紅布警戒繩和一隻從土裡伸出來的巨手。趁天黑前在那一側補牆、蓋塔、調兵，晚上會好守很多。
 - **戰術暫停**：按 P 讓時間停下來，照樣能下令、蓋建築，想清楚再繼續打。
 - **資源據點**：油井、軍火庫、醫院廢墟、廢棄工廠、補給倉庫各管一件事，先搶哪一座看你缺什麼。
-- **會變的戰場**：火箭、炸藥和火焰能把樹林燒出一條路，座駕也撞得倒樹。
+- **會變的戰場**：火箭、炸藥和火焰能把樹林燒出一條路；推土車一路推過去，樹會裂開、倒下，留下一排樹樁，路就開好了。
 - **統一王國**：出生地周圍有 12 個部落，分屬五大陣營，打法各不相同。攻下大本營後可以掠奪、收編或安撫；統一之後還有屍王之巢。
 - **部隊養成**：8 種步兵、5 種載具，每一種都有自己的天賦盤；四條科技路線；殺敵會升老兵。
-- **指揮官**：手槍開局就有，另外四把武器用軍武藍圖解鎖（3 份一把），在軍武研究中心強化；三種座駕是越野機車、武裝吉普和裝甲推土車：騎機車、開吉普時照樣能用手上的槍，推土車有自己的主砲，還能撞開城牆。被指揮官打中的敵人會被標記，部隊集火它傷害更高。
+- **指揮官**：手槍開局就有，另外四把武器用軍武藍圖解鎖（3 份一把），在軍武研究中心強化；三種座駕是越野機車、武裝吉普和裝甲推土車：騎機車、開吉普時照樣能用手上的槍，推土車有自己的主砲，還能撞開城牆。每一台都有自己的儀表板：時速、車況、多久後入夜、附近有幾個敵人，開車時瞄一眼就知道；天黑以後車頭燈會自己亮。被指揮官打中的敵人會被標記，部隊集火它傷害更高。
 - **成就與外觀**：16 個成就，有些會送外觀：六款座駕塗裝、三款指揮官換裝。還沒解鎖的可以先試穿。
 - **災變檔案**：野外的遺跡藏著舊時代的紀錄，派兵解讀，一份一份拼出這片廢土的故事。
 - **放大地圖**：滾輪縮放、拖曳移動、點一下鏡頭就跳過去，王國邊界和各部落一目了然。
@@ -37,6 +37,10 @@
 | 角色視角 | 放大地圖 |
 |---|---|
 | ![角色視角](docs/hero.jpg) | ![放大地圖](docs/map.jpg) |
+
+| 開吉普衝進屍群 | 開推土車推倒樹林 |
+|---|---|
+| ![開吉普衝進屍群](docs/ride.jpg) | ![開推土車推倒樹林](docs/dozer.jpg) |
 
 | 短局：選帶哪一群人 | 外觀：座駕塗裝 |
 |---|---|
@@ -60,7 +64,7 @@
 
 ## English
 
-Apocalypse Tribes is a post-apocalyptic real-time strategy game. Gather supplies and build your camp by day, hold out against the zombie horde by night (each morning the map marks where it will come from), and absorb the 12 tribes of the Kingdom across a four-chapter campaign. Command from above, or switch to Hero View at any moment and fight alongside your troops. Short Game (up to 20 days, about 80 minutes at most) and the 10-Day Rush (about 40 minutes) open after Chapter 2, with different origins, challenges and wasteland events every time, plus a Weekly World that everyone shares. Free Mode opens once you finish the campaign.
+Apocalypse Tribes is a post-apocalyptic real-time strategy game. Gather supplies and build your camp by day, hold out against the zombie horde by night (each morning the map marks where it will come from), and absorb the 12 tribes of the Kingdom across a four-chapter campaign. Command from above, or switch to Hero View at any moment and fight alongside your troops, on foot or behind the wheel of a dirt bike, an armed jeep or an armored bulldozer that knocks down trees and walls. Short Game (up to 20 days, about 80 minutes at most) and the 10-Day Rush (about 40 minutes) open after Chapter 2, with different origins, challenges and wasteland events every time, plus a Weekly World that everyone shares. Free Mode opens once you finish the campaign.
 
 The game is playable in English (switch language at the top right of the main menu). The Windows download link is in the table above; the game updates itself on launch. Questions, bug reports and share codes are welcome on our [Discord](https://discord.gg/cWXaQudeCq). The wiki is currently in Traditional Chinese.
 
