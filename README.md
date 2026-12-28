@@ -17,12 +17,14 @@
 
 ## 遊戲內容
 
-- **四章戰役**：序章教你基本操作，接著是營火、部落、統一、屍王四章，建築、兵種和科技一章一章開放。
+- **四章戰役**：序章教你基本操作，接著是營火、部落、統一、屍王四章，建築、兵種和科技一章一章開放。任務分成主線和支線：主線一次一件，照著做就不會卡住，全部完成就能前往下一章；支線不做也能過關，做完有額外的幫手和獎勵。
 - **短局**：破完第二章就能玩。三個部落、最多 20 天，拆掉屍王之巢或守過最後一夜就贏，80 分鐘內打得完一場；想更快就選「10 天快打」，約 40 分鐘。
 - **每一局都不一樣**：五種出身、六種挑戰、六種特別的夜晚、十二種荒野事件。每週換一個「本週世界」，大家玩同一局；把分享碼貼給朋友，也能玩同一局。
 - **自由模式**：四章打完開放，部落會隨時間變強。王國解放以後可以修鐵路、開列車，每五天開一次圓桌會議。
 - **兩種視角**：從空中框選部隊、蓋建築的指揮視角，和自己拿槍下場的角色視角，隨時切換。
 - **日夜循環**：白天擴張、佔資源點、拆屍巢；入夜後屍潮會攻擊所有部落的營地，每隔幾天還有血月夜。
+- **看得到今晚從哪裡來**：天一亮，屍群要來的位置就會立起紅布警戒繩和一隻從土裡伸出來的巨手。趁天黑前在那一側補牆、蓋塔、調兵，晚上會好守很多。
+- **戰術暫停**：按 P 讓時間停下來，照樣能下令、蓋建築，想清楚再繼續打。
 - **資源據點**：油井、軍火庫、醫院廢墟、廢棄工廠、補給倉庫各管一件事，先搶哪一座看你缺什麼。
 - **會變的戰場**：火箭、炸藥和火焰能把樹林燒出一條路，座駕也撞得倒樹。
 - **統一王國**：出生地周圍有 12 個部落，分屬五大陣營，打法各不相同。攻下大本營後可以掠奪、收編或安撫；統一之後還有屍王之巢。
@@ -58,7 +60,7 @@
 
 ## English
 
-Apocalypse Tribes is a post-apocalyptic real-time strategy game. Gather supplies and build your camp by day, hold out against the zombie horde by night, and absorb the 12 tribes of the Kingdom across a four-chapter campaign. Command from above, or switch to Hero View at any moment and fight alongside your troops. Short Game (up to 20 days, about 80 minutes at most) and the 10-Day Rush (about 40 minutes) open after Chapter 2, with different origins, challenges and wasteland events every time, plus a Weekly World that everyone shares. Free Mode opens once you finish the campaign.
+Apocalypse Tribes is a post-apocalyptic real-time strategy game. Gather supplies and build your camp by day, hold out against the zombie horde by night (each morning the map marks where it will come from), and absorb the 12 tribes of the Kingdom across a four-chapter campaign. Command from above, or switch to Hero View at any moment and fight alongside your troops. Short Game (up to 20 days, about 80 minutes at most) and the 10-Day Rush (about 40 minutes) open after Chapter 2, with different origins, challenges and wasteland events every time, plus a Weekly World that everyone shares. Free Mode opens once you finish the campaign.
 
 The game is playable in English (switch language at the top right of the main menu). The Windows download link is in the table above; the game updates itself on launch. Questions, bug reports and share codes are welcome on our [Discord](https://discord.gg/cWXaQudeCq). The wiki is currently in Traditional Chinese.
 
